@@ -1,0 +1,24 @@
+compatible: "nxp,lpc17xx-iocon"
+
+include:
+  - name: base.yaml
+  - name: nxp,lpc-iocon-pinctrl.yaml
+    child-binding:
+      child-binding:
+        property-allowlist:
+          - pinmux
+
+child-binding:
+  description: LPC17XX IOCON pin controller pin group
+  child-binding:
+    description: |
+      LPC17XX IOCON pin controller pin configuration node
+
+    include:
+      - name: pincfg-node.yaml
+        property-allowlist:
+          - drive-open-drain
+          - bias-pull-up
+          - bias-pull-down
+          - drive-push-pull
+          - input-schmitt-enable

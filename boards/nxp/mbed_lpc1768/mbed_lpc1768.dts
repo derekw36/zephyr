@@ -1,6 +1,7 @@
 /dts-v1/;
 
 #include <nxp/lpc/lpc17xx/nxp_lpc1768.dtsi>
+#include <nxp/lpc/lpc17xx/nxp_lpc17xx_pinctrl.dtsi>
 
 / {
 	model = "mbed NXP LPC1768";

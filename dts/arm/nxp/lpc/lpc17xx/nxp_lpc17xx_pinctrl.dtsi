@@ -1,0 +1,56 @@
+#include "zephyr/dt-bindings/pinctrl/lpc17xx-pinctrl.h"
+
+
+&iocon {
+	/* P0.0 */
+	p00_group {
+		p00_rd1 {
+			pinmux = <LPC17XX_PINMUX(0, 0, 1)>;
+		};
+
+		p00_txd3 {
+			pinmux = <LPC17XX_PINMUX(0, 0, 2)>;
+		};
+
+		p00_sda1 {
+			pinmux = <LPC17XX_PINMUX(0, 0, 3)>;
+		};
+	};
+
+	/* P0.1 */
+	p01_group {
+		p01_td1 {
+			pinmux = <LPC17XX_PINMUX(0, 1, 1)>;
+		};
+
+		p01_rxd3 {
+			pinmux = <LPC17XX_PINMUX(0, 1, 2)>;
+		};
+
+		p01_scl1 {
+			pinmux = <LPC17XX_PINMUX(0, 1, 3)>;
+		};
+	};
+
+	/* P0.2 */
+	p02_group {
+		p02_txd0 {
+			pinmux = <LPC17XX_PINMUX(0, 2, 1)>;
+		};
+
+		p02_ad07 {
+			pinmux = <LPC17XX_PINMUX(0, 2, 2)>;
+		};
+	};
+
+	/* P0.3 */
+	p03_group {
+		p03_rxd0 {
+			pinmux = <LPC17XX_PINMUX(0, 3, 1)>;
+		};
+
+		p03_ad06 {
+			pinmux = <LPC17XX_PINMUX(0, 3, 2)>;
+		};
+	};
+};
